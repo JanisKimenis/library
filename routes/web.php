@@ -10,4 +10,7 @@ Route::get('/', function () {
 
 Route::get('/books', [BookController::class, 'index']); #skatīt visas grāmatas
 Route::get('/books/create', [BookController::class, 'create']);
+Route::post('/books/store', [BookController::class, 'store']);
+Route::get('/books/{book}', [BookController::class, 'show']);
+
 
